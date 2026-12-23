@@ -7,7 +7,7 @@ const connectDB = async () => {
       `${process.env.MONGO_URI}/${DB_NAME}`
     );
     console.log(
-      `Coonected with Database! DB Host: ${connectionInstance.connection.host}`
+      `Connected with Database! DB Host: ${connectionInstance.connection.host}`
     );
   } catch (error) {
     console.log(`Connection failed with database!`, error);
